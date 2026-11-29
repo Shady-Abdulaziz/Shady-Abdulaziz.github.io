@@ -483,5 +483,17 @@ document.getElementById('langToggle').addEventListener('click', function () {
 if (location.hash === '#ar') { document.getElementById('langToggle').click(); }
 </script>
 
+
+<script>
+document.querySelectorAll('.rich').forEach(function (n) { n.setAttribute('data-en-html', n.innerHTML); });
+document.getElementById('langToggle').addEventListener('click', function () {
+  var ar = document.documentElement.lang === 'ar';
+  document.querySelectorAll('.rich').forEach(function (n) {
+    if (ar) { n.textContent = n.getAttribute('data-ar'); }
+    else { n.innerHTML = n.getAttribute('data-en-html'); }
+  });
+});
+</script>
+
 </body>
 </html>
