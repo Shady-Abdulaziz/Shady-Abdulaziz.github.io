@@ -409,6 +409,14 @@ body.fx-off .wisp-layer,body.fx-off .tw-layer,body.fx-off .hero-fx *{animation-p
 @media (max-width:760px){.nav{padding:12px 20px}.hero{padding-top:6px;padding-bottom:32px}.stats-band .stats{padding-block:18px}}
 /* ---- mobile: tighter section spacing ---- */
 @media (max-width:760px){main{gap:34px;padding:20px 20px 24px}.sec-t{margin-bottom:14px}.eyebrow{margin-bottom:6px}.statement .lead{line-height:1.55}.extra-card{margin-top:16px;padding:18px 18px}.sub-t{margin:14px 0 8px}.cta-final{padding:28px 0 6px}.cta-final .lead{margin-bottom:16px}footer{margin-top:12px;padding:18px 20px}.dom,.edu-card{padding:16px}.exp-item{padding:14px 16px}.pub{padding-top:14px !important;padding-bottom:14px !important}}
+
+.phil-lead { color:#eaf6ff; font-size:1.06rem; line-height:1.7; max-width:none; margin:0 0 20px; text-align:justify; text-justify:inter-word; text-align-last:start; }
+.phil-grid { margin-bottom:34px; grid-template-columns:repeat(2,minmax(0,1fr)); }
+@media (max-width:700px){ .phil-grid { grid-template-columns:1fr; } }
+.phil-body { color:#cfe8ff; font-size:.95rem; line-height:1.65; margin-top:8px; text-align:justify; text-justify:inter-word; text-align-last:start; overflow-wrap:anywhere; }
+.nav-links a { white-space:nowrap; }
+@media (max-width:960px){ .nav-links { gap:14px; margin-inline-end:12px; } .nav-links a { font-size:.76rem; letter-spacing:0; } }
+[lang=ar] .phil-body, [lang=ar] .phil-lead { hyphens:none; -webkit-hyphens:none; }
 </style>
 </head>
 <body>
@@ -424,7 +432,7 @@ body.fx-off .wisp-layer,body.fx-off .tw-layer,body.fx-off .hero-fx *{animation-p
 
 <nav class="nav">
   <span class="brand" data-en="Dr. Shady G. Abdulaziz" data-ar="د. شادي جمعة عبد العزيز">Dr. Shady G. Abdulaziz</span>
-  <div class="nav-links"><a href="#domains" data-en="Work" data-ar="مجالات العمل">Work</a><a href="#publications" data-en="Research" data-ar="الأبحاث">Research</a><a href="#teaching" data-en="Teaching" data-ar="التدريس">Teaching</a><a href="#contact" data-en="Contact" data-ar="تواصل">Contact</a></div>
+  <div class="nav-links"><a href="#domains" data-en="Work" data-ar="مجالات العمل">Work</a><a href="#publications" data-en="Research" data-ar="الأبحاث">Research</a><a href="#teaching" data-en="Teaching Philosophy" data-ar="فلسفة التدريس">Teaching Philosophy</a><a href="#contact" data-en="Contact" data-ar="تواصل">Contact</a></div>
   <button id="langToggle" type="button">العربية</button>
 </nav>
 <header class="hero">
@@ -644,7 +652,14 @@ body.fx-off .wisp-layer,body.fx-off .tw-layer,body.fx-off .hero-fx *{animation-p
   </section>
   <section id="teaching">
     <p class="eyebrow" data-en="In the classroom" data-ar="في قاعة التدريس">In the classroom</p>
-    <h2 class="sec-t" data-en="Teaching" data-ar="التدريس" >Teaching</h2>
+    <h2 class="sec-t" data-en="Teaching Philosophy" data-ar="فلسفة التدريس" >Teaching Philosophy</h2>
+    <p class="phil-lead" data-en="Computer science is learned by building. I tie every concept to something students can run, break and fix: a program they write, a database they design, a cloud service they deploy, a security weakness they diagnose." data-ar="علوم الحاسب تُتعلَّم بالبناء. أربط كل مفهوم بشيء يستطيع الطالب تشغيله وتجربته وإصلاحه: برنامج يكتبه، أو قاعدة بيانات يصمّمها، أو خدمة سحابية ينشرها، أو ثغرة أمنية يحلّلها.">Computer science is learned by building. I tie every concept to something students can run, break and fix: a program they write, a database they design, a cloud service they deploy, a security weakness they diagnose.</p>
+    <div class="timeline phil-grid">
+<div class="exp-item phil-item"><div class="exp-role" data-en="Applied learning" data-ar="التعلّم التطبيقي">Applied learning</div><p class="phil-body" data-en="A solid theoretical core, reinforced with labs, projects and case discussions, so students finish each course with a working result." data-ar="أساس نظري متين تدعمه معامل ومشاريع ومناقشة حالات، ليخرج الطالب من كل مقرر بنتيجة عملية.">A solid theoretical core, reinforced with labs, projects and case discussions, so students finish each course with a working result.</p></div>
+<div class="exp-item phil-item"><div class="exp-role" data-en="Critical thinking over memorization" data-ar="التفكير النقدي قبل الحفظ">Critical thinking over memorization</div><p class="phil-body" data-en="I assess through projects, presentations and open-ended problems, and give detailed feedback so assessment is part of teaching." data-ar="أقيّم الطلاب من خلال المشاريع والعروض والمسائل المفتوحة، وأقدّم تغذية راجعة مفصّلة لتصبح عملية التقييم جزءًا من التعليم.">I assess through projects, presentations and open-ended problems, and give detailed feedback so assessment is part of teaching.</p></div>
+<div class="exp-item phil-item"><div class="exp-role" data-en="Mentorship beyond the lecture" data-ar="الإرشاد خارج قاعة المحاضرة">Mentorship beyond the lecture</div><p class="phil-body" data-en="I supervise graduation and research projects closely, because a student&#x27;s first research or capstone experience often shapes their career." data-ar="أشرف عن قرب على مشاريع التخرج والمشاريع البحثية، لأن أول تجربة بحثية أو مشروع تخرج للطالب كثيرًا ما تحدد مساره المهني.">I supervise graduation and research projects closely, because a student's first research or capstone experience often shapes their career.</p></div>
+<div class="exp-item phil-item"><div class="exp-role" data-en="Technology and quality" data-ar="التقنية والجودة">Technology and quality</div><p class="phil-body" data-en="I teach face-to-face, blended and online, and have worked under academic accreditation frameworks such as ABET and NCAAA, where learning outcomes, assessment and continuous improvement connect." data-ar="أدرّس حضوريًا ومدمجًا وعن بُعد، وعملت وفق أطر الاعتماد الأكاديمي مثل ABET و NCAAA، حيث تترابط مخرجات التعلّم والتقييم والتحسين المستمر.">I teach face-to-face, blended and online, and have worked under academic accreditation frameworks such as ABET and NCAAA, where learning outcomes, assessment and continuous improvement connect.</p></div>
+    </div>
     <h3 class="sub-t" data-en="Core computing" data-ar="مقررات أساسية في الحاسب">Core computing</h3>
     <ul class="chips"><li class="chip" data-en="Computer Programming" data-ar="برمجة الحاسب">Computer Programming</li>
 <li class="chip" data-en="Introduction to Algorithms &amp; Programming" data-ar="مدخل إلى الخوارزميات والبرمجة">Introduction to Algorithms &amp; Programming</li>
@@ -732,6 +747,27 @@ document.getElementById('langToggle').addEventListener('click', function () {
 <script>
 (function(){var hero=document.querySelector('.hero');if(!('IntersectionObserver' in window)||!hero)return;
 new IntersectionObserver(function(e){document.body.classList.toggle('fx-off',!e[0].isIntersecting)}).observe(hero);})();
+</script>
+<script>
+(function(){
+  var el=document.querySelector('.phil-lead'); if(!el) return;
+  function fit(){
+    el.style.fontSize=''; el.style.textAlignLast='';
+    if(window.innerWidth<=760) return;
+    var lo=14, hi=34, best=null;
+    for(var i=0;i<14;i++){
+      var mid=(lo+hi)/2; el.style.fontSize=mid+'px';
+      var lh=parseFloat(getComputedStyle(el).lineHeight)||mid*1.7;
+      var lines=Math.round(el.getBoundingClientRect().height/lh);
+      if(lines<=2){best=mid; lo=mid;} else {hi=mid;}
+    }
+    if(best){ el.style.fontSize=best+'px'; el.style.textAlignLast='justify'; } else { el.style.fontSize=''; }
+  }
+  window.addEventListener('load',fit); window.addEventListener('resize',fit);
+  document.getElementById('langToggle').addEventListener('click',function(){ setTimeout(fit,0); });
+  if(document.fonts&&document.fonts.ready) document.fonts.ready.then(fit);
+  fit();
+})();
 </script>
 </body>
   </html>
